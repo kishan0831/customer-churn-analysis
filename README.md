@@ -112,7 +112,7 @@ If you'd like to discuss this project or view more of my work:
 **Kishan Patel**  
 📍 New York, USA  
 📧 kishanp5161@gmail.com  
-🔗 LinkedIn: https://www.linkedin.com/in/kishan-patel-b718701b3  
+🔗 LinkedIn: https://www.linkedin.com/in/kishanpatel5161  
 💻 Portfolio: https://kishan0831.github.io  
 
 ---
